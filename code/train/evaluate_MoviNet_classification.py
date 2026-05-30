@@ -61,6 +61,11 @@ def init_GPU(device):
     #CHANGE ME
     os.environ["CUDA_VISIBLE_DEVICES"] = str(device)
 
+    if str(device) == '-1' or (isinstance(device, int) and device < 0):
+        tf.config.set_visible_devices([], 'GPU')
+        print("GPU disabled, running on CPU.")
+        return
+
     gpus = tf.config.list_physical_devices('GPU')
     if gpus:
         try:

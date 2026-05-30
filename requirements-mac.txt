@@ -1,0 +1,16 @@
+# Top-level dependencies for healthgait on macOS GPU (Apple Silicon)
+
+tensorflow==2.14.0
+tensorflow-metal>=1.1.0,<1.2.0
+tf-models-official==2.14.2
+keras-tuner
+scikit-learn
+scikit-optimize
+xgboost
+pandas
+numpy<2
+scipy
+matplotlib
+seaborn
+opencv-python
+wandb
